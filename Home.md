@@ -40,5 +40,5 @@ git add .
 
 git commit -m "fix merge conflict"
 
-git push origin HEAD
+git push origin upgrade/mas-v1.2.0
 ```
