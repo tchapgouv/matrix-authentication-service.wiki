@@ -40,5 +40,5 @@ git add .
 
 git commit -m "fix merge conflict"
 
-git push
+git push origin HEAD
 ```
