@@ -42,3 +42,7 @@ git commit -m "fix merge conflict"
 
 git push origin upgrade/mas-v1.2.0
 ```
+
+Create a PR et get it approved.
+
+WARNING Don't squash, don't rebase, **do a merge commit **  we want to preserve the Element git history
