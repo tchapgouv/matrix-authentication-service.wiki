@@ -12,18 +12,17 @@ git fetch element tag v1.2.0
 ## Create a new branch from main_tchap
 git checkout origin/main_tchap -b upgrade/mas-v1.2.0
 
-## Merge the last element-web release in Tchap-web
+## Merge the last element-hq/matrix-authentication-service release in tchapgouv/matrix-authentication-service
 git merge v1.2.0
 
 # FIX conflict and and stash the changes
 # run end to end tests to approve changes
 
+# Stash your changes : this will keep your conflict resolution in separate commits in case there are errors
 git stash -u
 
 
-# This will keep your conflict resolution in separate commits in case there are errors
-# The redo the merge without fixing the conflict and directly commiting them
-
+# Then redo the merge without fixing the conflict and directly commiting them
 git merge v1.2.0
 
 git add .
@@ -32,13 +31,12 @@ git add .
 git merge --continue
 
 # Finally unstash your fix 
-
 #git checkout stash -- . # This is preferred over git stash pop or apply which will try to merge the changes and create more conflicts
 #olivier : `git checkout stash -- .` did not worked, then I git apply stash and it did create more conflicts :D
 
 git add .
 
-git commit -m "fix merge conflict"
+git commit -m "fix merge conflict for v1.2.0"
 
 git push origin upgrade/mas-v1.2.0
 ```
