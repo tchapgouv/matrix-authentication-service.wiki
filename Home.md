@@ -44,3 +44,15 @@ git push origin upgrade/mas-v1.2.0
 Create a PR et get it approved.
 
 WARNING Don't squash, don't rebase, **do a merge commit **  we want to preserve the Element git history
+
+
+### Update policies when creating release
+- Build the Open Policy Agent policies
+  ```sh
+  cd policies
+  make
+  # OR, if you don't have `opa` installed and want to build through the OPA docker image
+  make DOCKER=1
+  cd ..
+  ```
+- Push the policy.wasm in tchap-infra/ansible/roles/matrix-authentication-service/files
