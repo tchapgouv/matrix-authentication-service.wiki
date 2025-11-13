@@ -4,10 +4,10 @@ The procedure below describes a merge of matrix-authentication-service with tag 
 
 ```yaml
 ## Add element remote repository if you don’t have it
-git remote add element https://github.com/element-hq/matrix-authentication-service.git --no-tags
+git remote add origin https://github.com/element-hq/matrix-authentication-service.git --no-tags
 
 ## Fetch specific tag from element repository
-git fetch element tag v1.2.0
+git fetch origin tag v1.2.0
 
 ## Create a new branch from main_tchap
 git checkout origin/main_tchap -b upgrade/mas-v1.2.0
