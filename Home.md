@@ -31,8 +31,7 @@ git add .
 git merge --continue
 
 # Finally unstash your fix 
-#git checkout stash -- . # This is preferred over git stash pop or apply which will try to merge the changes and create more conflicts
-#olivier : `git checkout stash -- .` did not worked, then I git apply stash and it did create more conflicts :D
+git checkout stash -- . # This is preferred over git stash pop or apply which will try to merge the changes and create more conflicts
 
 git add .
 
