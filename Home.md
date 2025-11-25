@@ -3,17 +3,20 @@
 The procedure below describes a merge of matrix-authentication-service with tag 1.6.0
 
 ```yaml
+
+export TAG_VERSION=v1.7.0-rc.0
+
 ## Add element remote repository if you don’t have it
 git remote add upstream https://github.com/element-hq/matrix-authentication-service.git --no-tags
 
 ## Fetch specific tag from element repository
-git fetch upstream tag v1.6.0
+git fetch upstream tag $TAG_VERSION
 
 ## Create a new branch from main_tchap
-git checkout origin/main_tchap -b upgrade/mas-v1.6.0
+git checkout origin/main_tchap -b upgrade/mas-$TAG_VERSION
 
 ## Merge the last element-hq/matrix-authentication-service release in tchapgouv/matrix-authentication-service
-git merge v1.6.0
+git merge $TAG_VERSION
 
 # FIX conflict and and stash the changes
 # run end to end tests to approve changes
@@ -23,7 +26,7 @@ git stash -u
 
 
 # Then redo the merge without fixing the conflict and directly commiting them
-git merge v1.6.0
+git merge $TAG_VERSION
 
 git add .
 #sometimes you need to git add unmerged files one by one
@@ -35,9 +38,9 @@ git checkout stash -- . # This is preferred over git stash pop or apply which wi
 
 git add .
 
-git commit -m "fix merge conflict for v1.6.0"
+git commit -m "fix merge conflict for $TAG_VERSION"
 
-git push origin upgrade/mas-v1.6.0
+git push origin upgrade/mas-$TAG_VERSION
 ```
 
 Create a PR et get it approved.
