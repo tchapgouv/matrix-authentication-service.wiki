@@ -4,7 +4,7 @@ The procedure below describes a merge of matrix-authentication-service with tag 
 
 ```yaml
 
-export TAG_VERSION=v1.7.0-rc.0
+export TAG_VERSION=v1.7.0
 
 ## Add element remote repository if you don’t have it
 git remote add upstream https://github.com/element-hq/matrix-authentication-service.git --no-tags
