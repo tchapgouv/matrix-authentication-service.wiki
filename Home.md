@@ -13,7 +13,8 @@ git remote add upstream https://github.com/element-hq/matrix-authentication-serv
 git fetch upstream tag $TAG_VERSION
 
 ## Create a new branch from main_tchap
-git checkout origin/main_tchap -b upgrade/mas-$TAG_VERSION
+git checkout -b upgrade/mas-$TAG_VERSION origin/main_tchap
+git push -u origin upgrade/mas-$TAG_VERSION
 
 ## Merge the last element-hq/matrix-authentication-service release in tchapgouv/matrix-authentication-service
 git merge $TAG_VERSION
