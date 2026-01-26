@@ -1,3 +1,5 @@
+Nouvelle URL de la documentation : https://docs.tchap.incubateur.net/
+
 ### Upgrade matrix-authentication-service
 
 The procedure below describes a merge of matrix-authentication-service with tag 1.6.0
