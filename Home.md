@@ -1,5 +1,9 @@
 Nouvelle URL de la documentation : https://docs.tchap.incubateur.net/
 
+### release new version
+
+Use github UI to create and publish a new tag/release based on the pattern : vX.Y.Z_1.8.0 where X.Y.Z is the Tchap version and 1.8.0 is the Element version
+
 ### Upgrade matrix-authentication-service
 
 The procedure below describes a merge of matrix-authentication-service with tag 1.6.0
