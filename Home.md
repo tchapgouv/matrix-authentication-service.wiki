@@ -39,6 +39,7 @@ git add .
 #sometimes you need to git add unmerged files one by one
 
 git merge --continue
+#add "with conflicts to the merge commit"
 
 # Finally unstash your fix 
 git checkout stash -- . # This is preferred over git stash pop or apply which will try to merge the changes and create more conflicts
